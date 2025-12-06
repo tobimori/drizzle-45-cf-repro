@@ -1,0 +1,21 @@
+{
+	"name": "still-paper-b225",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@types/pg": "^8.15.6",
+		"typescript": "^5.5.2",
+		"wrangler": "^4.53.0"
+	},
+	"dependencies": {
+		"drizzle-orm": "^0.45.0",
+		"pg": "^8.16.3"
+	}
+}
